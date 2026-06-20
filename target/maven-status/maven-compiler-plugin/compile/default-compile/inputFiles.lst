@@ -1,0 +1,15 @@
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\config\SecurityConfig.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\model\Insumo.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\repository\TransaccionRepository.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\model\TipoTransaccion.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\dto\ConsumoRequest.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\controller\GlobalExceptionHandler.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\controller\InsumoController.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\dto\TransaccionDTO.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\service\InventarioService.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\dto\CreateInsumoRequest.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\model\TransaccionInventario.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\InventarioApplication.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\dto\UpdateStockRequest.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\dto\InsumoDTO.java
+C:\Users\maldo\FitProject\Producto\Backend\MS-Inventario\src\main\java\com\fitproject\inventario\repository\InsumoRepository.java
